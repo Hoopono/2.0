@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selinho — Cartão fidelidade digital para o seu negócio</title>
+<meta name="description" content="Cartão fidelidade digital: o cliente digita o CPF e vê os selinhos. Sem app, sem papel.">
+<meta name="theme-color" content="#151413">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600;1,9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151413;--cream:#F6EBDD;--mut:#a39a8e;--o1:#FF6A1A;--o2:#FF9A2E;--line:rgba(255,106,26,.55)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:400 17px/1.55 'DM Sans',system-ui,sans-serif;padding-bottom:84px;overflow-x:hidden}
+h1,h2,.logo{font-family:'Fraunces',Georgia,serif;margin:0;letter-spacing:-.02em}
+.w{max-width:1000px;margin:0 auto;padding:0 24px;position:relative}
+.glow{position:absolute;right:-120px;top:120px;width:520px;height:520px;background:radial-gradient(circle,rgba(255,106,26,.28),transparent 65%);pointer-events:none}
+header{display:flex;align-items:center;gap:16px;padding:26px 0}
+.logo{font-weight:800;font-size:30px;display:flex;align-items:center;gap:10px}
+.logo svg{filter:drop-shadow(0 0 10px rgba(255,106,26,.7))}
+.tag{border-left:1px solid #3a3733;padding-left:16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);line-height:1.4}
+.hero{display:grid;gap:44px;padding:36px 0 64px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.15fr .85fr}}
+h1{font-size:clamp(40px,8vw,70px);font-weight:800;line-height:1.04}
+h1 em{display:block;font-weight:600;background:linear-gradient(90deg,var(--o1),var(--o2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:#d8cfc2;max-width:28em;margin:22px 0 0}
+.rule{width:110px;height:2px;background:var(--o1);margin:34px 0}
+.btn{display:inline-block;border:0;border-radius:999px;padding:16px 30px;font:700 16px 'DM Sans',sans-serif;text-decoration:none;cursor:pointer;color:#151413;background:linear-gradient(90deg,var(--o1),var(--o2));box-shadow:0 10px 30px rgba(255,106,26,.3)}
+.btn.o{background:none;color:var(--cream);border:2px solid var(--line);box-shadow:none;padding:12px 22px}
+.phone{justify-self:center;width:min(300px,100%);background:#0d0c0b;border:2px solid #34302b;border-radius:38px;padding:14px;transform:rotate(5deg);box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 90px rgba(255,106,26,.25)}
+.screen{background:linear-gradient(180deg,#1d1b19,#141312);border-radius:26px;padding:22px 18px}
+.screen small{display:block;color:var(--mut);font-size:12px}.screen h2{font-size:22px;margin:2px 0 16px}
+.card{background:var(--o1);background:linear-gradient(145deg,#FF6A1A,#FF9A2E);border-radius:22px;padding:16px;color:#151413}
+.card b{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.g{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.s{aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.92);position:relative}
+.s::after{content:"";position:absolute;inset:0;border-radius:50%;background:#151413;transform:scale(0);animation:p 10s infinite;animation-delay:calc(var(--i)*.5s)}
+@keyframes p{0%{transform:scale(0)}4%{transform:scale(1.2)}6%,80%{transform:scale(1)}90%,100%{transform:scale(0)}}
+.card p{margin:12px 0 0;font-weight:700;font-size:13px}
+.list{display:grid;gap:26px;padding:0 0 56px}
+@media(min-width:820px){.list{grid-template-columns:1fr 1fr;gap:34px 48px}}
+.it{display:flex;gap:18px;align-items:flex-start}
+.ic{flex:none;width:68px;height:68px;border:2px solid var(--line);border-radius:18px;display:grid;place-items:center;color:var(--o1);font:700 20px 'DM Sans'}
+.it h2{font:700 22px 'DM Sans',sans-serif;letter-spacing:0}.it p{margin:2px 0 0;color:var(--mut)}
+.talk{display:flex;gap:18px;align-items:center;margin-bottom:10px}
+.talk .ic{border-radius:50%;width:72px;height:72px}.talk span{border-left:1px solid #3a3733;padding-left:18px;color:var(--o1);font-weight:700;letter-spacing:.06em}
+.big{font-size:clamp(30px,5vw,44px);font-weight:600;line-height:1.12;margin:6px 0 26px}
+.steps{color:#d8cfc2;margin:0 0 56px;padding-left:22px}.steps li{margin:8px 0}
+#entrar{background:#1d1b19;border:1px solid #34302b;border-radius:28px;padding:28px;max-width:470px;margin:0 auto 56px}
+.tabs{display:flex;gap:8px;margin-bottom:18px}.tabs button{flex:1}.tabs .on{background:linear-gradient(90deg,var(--o1),var(--o2));color:#151413;border-color:transparent}
+form{display:grid;gap:12px}label{font-weight:700;font-size:14px}
+input{width:100%;height:52px;border:2px solid #3a3733;border-radius:14px;padding:0 14px;font:500 16px 'DM Sans',sans-serif;background:#12110f;color:var(--cream);margin-top:6px}
+input:focus{outline:0;border-color:var(--o1)}
+#msg{min-height:22px;font-weight:700;font-size:15px;margin-top:10px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid #2a2724;padding:20px 0 30px;color:var(--mut);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:block;text-align:center;text-decoration:none;color:#151413;font:700 20px 'DM Sans',sans-serif;padding:22px 16px calc(22px + env(safe-area-inset-bottom,0px));border-radius:24px 24px 0 0;background:linear-gradient(90deg,var(--o1),var(--o2))}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.s::after{animation:none;transform:scale(1)}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="glow" aria-hidden="true"></div>
+<div class="w">
+<header>
+  <span class="logo"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A1A"/><stop offset="1" stop-color="#FF9A2E"/></linearGradient></defs><path fill="url(#hg)" d="M12 22C5 17.2 1.5 13.2 2.1 8.8 2.5 5.6 5 3.5 7.7 3.7c1.8.1 3.2 1 4.3 2.5 1.1-1.5 2.5-2.4 4.3-2.5 2.7-.2 5.2 1.9 5.6 5.1.6 4.4-2.9 8.4-9.9 13.2z"/></svg>Selinho</span>
+  <span class="tag">Cartão fidelidade<br>digital</span>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Seu cliente corta uma vez e some. <em>Faça ele voltar.</em></h1>
+    <p class="lead">Um cartão fidelidade digital que passa confiança, fica no celular do cliente e traz mais atendimentos todos os dias. Sem app e sem papel perdido na bolsa.</p>
+    <div class="rule"></div>
+    <a class="btn wa" target="_blank" rel="noopener">Quero comprar</a>
+  </div>
+  <div class="phone" aria-hidden="true"><div class="screen"><small>Olá,</small><h2>Maria Souza</h2>
+    <div class="card"><b><span>Seu cartão</span><span>10 selinhos</span></b><div class="g" id="g"></div><p>🎁 No 10º selinho: presente da casa</p></div></div></div>
+</section>
+
+<section class="list">
+  <div class="it"><div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><div><h2>Sem app pra baixar</h2><p>O cliente abre o link, digita o CPF e vê o cartão.</p></div></div>
+  <div class="it"><div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg></div><div><h2>Painel no celular</h2><p>Dê selinho, cadastre cliente e veja o ranking em poucos toques.</p></div></div>
+  <div class="it"><div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.5 4.5 0 006.4 0l3-3a4.5 4.5 0 00-6.4-6.4l-1 1M14 10a4.5 4.5 0 00-6.4 0l-3 3a4.5 4.5 0 006.4 6.4l1-1"/></svg></div><div><h2>Seu nome, seu link</h2><p>Cada negócio tem o próprio endereço e os próprios clientes.</p></div></div>
+  <div class="it"><div class="ic">R$</div><div><h2>Preço fixo</h2><p>R$ 29,90 por mês. Clientes ilimitados, sem surpresas.</p></div></div>
+</section>
+
+<div class="talk"><div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1121 11.5z"/></svg></div><span>VAMOS CONVERSAR?</span></div>
+<h2 class="big">Chame no WhatsApp.<br>Nós criamos o seu cartão.</h2>
+<ol class="steps"><li>Chame no WhatsApp e fale o nome do seu negócio.</li><li>Faça o pagamento (Pix) e mande a sua logo.</li><li>Receba seu login e comece a dar selinhos no mesmo dia.</li></ol>
+<a class="btn wa" target="_blank" rel="noopener" style="margin-bottom:56px">Comprar pelo WhatsApp</a>
+
+<div class="foot"><span>Selinho</span><span>Cartão fidelidade · Feito por euuuu.jose</span></div>
+</div>
+<a class="bar wa" target="_blank" rel="noopener">Peça o seu no WhatsApp</a>
+<script>
+const WA = '55SEUNUMERO'; // ← seu WhatsApp (DDI+DDD+número)
+document.querySelectorAll('.wa').forEach((a) => { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá! Quero comprar o Selinho para o meu negócio.'); });
+document.getElementById('g').innerHTML = [...Array(10)].map((_, i) => `<div class="s" style="--i:${i}"></div>`).join('');
+</script></body></html>
